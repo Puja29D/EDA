@@ -1,8 +1,9 @@
-📊Retail Sales Data – Exploratory Data Analysis (EDA)
+*Retail Sales Data – Exploratory Data Analysis (EDA)*
 
 This project focuses on performing Exploratory Data Analysis (EDA) on a Retail Sales dataset to uncover trends, customer behavior, and product performance.
 The goal was to clean, analyze, and visualize the data to extract meaningful insights for business decision-making.
-Project Overview
+
+*Project Overview*
 
 The EDA includes:
 
