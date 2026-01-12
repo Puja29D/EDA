@@ -3,26 +3,10 @@
 This project focuses on performing Exploratory Data Analysis (EDA) on a Retail Sales dataset to uncover trends, customer behavior, and product performance.
 The goal was to clean, analyze, and visualize the data to extract meaningful insights for business decision-making.
 
-*Project Overview*
-
-The EDA includes:
-
-Dataset exploration
-
-Descriptive statistics
-
-Time series analysis
-
-Customer segmentation
-
-Product-level insights
-
-Sales trend visualizations
-
-Gender-wise sales analysis
-
 This analysis helps understand how sales change over time and how customer demographics influence purchasing patterns.
+
 🛠️ Steps Performed
+
 1️⃣ Data Import & Initial Exploration
 
 Imported essential Python libraries for data handling and visualization.
@@ -104,17 +88,11 @@ Gender-based purchasing patterns
 These insights can help businesses optimize marketing strategies, target specific age groups, and plan seasonal inventory better.
 🧰 Tech Stack Used
 
-Python
+Python,
+Pandas,
+NumPy,
+Matplotlib / Seaborn,
+Google Colab.
 
-Pandas
 
-NumPy
-
-Matplotlib / Seaborn
-
-Jupyter Notebook / Google Colab
-
-📎 Project Status
-
-✔️ Completed
 📊 Ready for visualization & dashboard building (future enhancement)
